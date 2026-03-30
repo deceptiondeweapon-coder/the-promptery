@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 import Home from "./Home";
 import Blog from "./Blog";
 import Legal from "./Legal";
@@ -15,6 +16,7 @@ export default function App() {
         <Route path="/Medical" element={<Medical />} />
         <Route path="/Engineering" element={<Engineering />} />
       </Routes>
+      <Analytics />
     </BrowserRouter>
   );
 }
